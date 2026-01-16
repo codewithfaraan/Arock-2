@@ -4,7 +4,7 @@ import SubHeading from './SubHeading'
 
 function CenterText() {
     return (
-        <div style={{position: "absolute", top: "50%", left: "50%", transform: "translate(-50%, -50%)",}}>
+        <div className="absolute top-[50%] left-[50%] -translate-x-[50%] -translate-y-[50%]">
             <HeroText />
             <SubHeading />
         </div>

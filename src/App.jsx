@@ -8,7 +8,7 @@ function App() {
   const [menuOpen, setMenuOpen] = useState(false)
 
   return (
-    <div style={{height: "100vh", backgroundColor: "#111", overflow: "hidden"}}>
+    <div className="h-screen bg-[#111] overflow-hidden">
       <MenuPage menuOpen={menuOpen} setMenuOpen={setMenuOpen} />
       <LoadParent />
       <Home menuOpen={menuOpen} setMenuOpen={setMenuOpen} />

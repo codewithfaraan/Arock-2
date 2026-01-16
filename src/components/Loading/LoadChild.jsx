@@ -20,7 +20,7 @@ function LoadChild() {
     });
 
     return (
-        <div ref={lineRef} style={{height: "100%", width: "0%", backgroundColor: "white", borderRadius: "0.25rem"}}>
+        <div ref={lineRef} className="h-full w-0 bg-white rounded-sm">
 
         </div>
     );

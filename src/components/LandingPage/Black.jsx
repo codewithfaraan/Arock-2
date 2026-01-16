@@ -16,7 +16,7 @@ function Black() {
     });
 
     return (
-        <div ref={blackRef} style={{height :"100%", backgroundColor: "#111", width: "100%", position: "absolute", zIndex: "20",}}>
+        <div ref={blackRef} className="h-full w-full bg-[#111] absolute z-20" style={{height :"100%", backgroundColor: "#111", width: "100%", position: "absolute", zIndex: "20",}}>
         
         </div>
     );

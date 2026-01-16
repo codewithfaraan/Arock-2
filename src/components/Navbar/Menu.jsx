@@ -7,7 +7,7 @@ function Menu(props) {
     };
 
     return (
-        <div onClick={menuBarOpens} style={{fontFamily: "a4", textTransform: "uppercase", opacity: "0.8", cursor: "pointer"}}>Menu</div>
+        <div onClick={menuBarOpens} className="font-[a4] uppercase opacity-[0.8] cursor-pointer">Menu</div>
     )
 }
 

@@ -25,7 +25,7 @@ function HeroText() {
     
     return (
         <div>
-            <h1 ref={textRef} style={{fontFamily: 'u8', fontSize :"12.91vw", textTransform: "uppercase", fontWeight: "900", lineHeight: "17vw", textAlign: "center",}}>Arock</h1>
+            <h1 ref={textRef} className="font-[u8] text-[12.91vw] uppercase font-black leading-[17vw] text-center">Arock</h1>
         </div>
     );
 };
