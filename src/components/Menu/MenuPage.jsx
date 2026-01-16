@@ -19,7 +19,7 @@ const MenuPage = (props) => {
     }}, [props.menuOpen]);
 
     return (
-        <div ref={menuRef} style={{position: "fixed", height: "100vh", width: "100vw", backgroundColor: "#111", top: "100%", zIndex: "50",}}>
+        <div ref={menuRef} className="fixed h-screen w-screen bg-[#111] top-[100%] z-50">
             <MenuLeft menuOpen={props.menuOpen} setMenuOpen={props.setMenuOpen} />
         </div>
     );

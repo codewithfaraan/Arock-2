@@ -33,17 +33,25 @@ const MenuLeft = (props) => {
     };
 
     return (
-        <div className="w-2/3 h-full flex gap-[23px]" style={{padding: "3.5rem 8rem"}}>
+        <div className="w-full sm:w-2/3 h-full flex flex-col-reverse sm:flex-row gap-[23px]" style={{padding: "2rem 2rem"}}>
             <div
-                ref={tiltRef} onMouseMove={handleMouseMove} onMouseLeave={resetTilt} className="h-full w-full relative flex items-center justify-center transition-transform duration-150 ease-out [transform-style:preserve-3d]">
-                <img className="h-full w-full object-cover object-center absolute opacity-[0.2] scale-[0.97]" src="https://images.prismic.io/arock-website-2023/9ef06a29-91de-4fb2-bb2a-2d208f8fcc2a_AROCK-_1497.jpg?fm=webp&q=100&fit=crop" alt="" />
-                <img className="h-full w-full object-cover object-center absolute opacity-[0.5] scale-[0.94]" src="https://images.prismic.io/arock-website-2023/9ef06a29-91de-4fb2-bb2a-2d208f8fcc2a_AROCK-_1497.jpg?fm=webp&q=100&fit=crop" alt="" />
-                <img className="h-full w-full object-cover object-center absolute opacity-[0.7] scale-[0.91]" src="https://images.prismic.io/arock-website-2023/9ef06a29-91de-4fb2-bb2a-2d208f8fcc2a_AROCK-_1497.jpg?fm=webp&q=100&fit=crop" alt="" />
-                <img className="h-full w-full object-cover object-center absolute opacity-[0.5]" style={{}} src="https://images.prismic.io/arock-website-2023/9ef06a29-91de-4fb2-bb2a-2d208f8fcc2a_AROCK-_1497.jpg?fm=webp&q=100&fit=crop" alt="" />
+                ref={tiltRef}
+                onMouseMove={handleMouseMove}
+                onMouseLeave={resetTilt}
+                className="h-[580px] sm:h-full w-full relative flex items-center justify-center transition-transform duration-150 ease-out [transform-style:preserve-3d]"
+            >
+                <img className="h-full w-full object-cover absolute opacity-[0.2] scale-[0.97]" src="https://images.prismic.io/arock-website-2023/9ef06a29-91de-4fb2-bb2a-2d208f8fcc2a_AROCK-_1497.jpg?fm=webp&q=100&fit=crop" alt="" />
+                <img className="h-full w-full object-cover absolute opacity-[0.5] scale-[0.94]" src="https://images.prismic.io/arock-website-2023/9ef06a29-91de-4fb2-bb2a-2d208f8fcc2a_AROCK-_1497.jpg?fm=webp&q=100&fit=crop" alt="" />
+                <img className="h-full w-full object-cover absolute opacity-[0.7] scale-[0.91]" src="https://images.prismic.io/arock-website-2023/9ef06a29-91de-4fb2-bb2a-2d208f8fcc2a_AROCK-_1497.jpg?fm=webp&q=100&fit=crop" alt="" />
+                <img className="h-full w-full object-cover absolute opacity-[0.5]" src="https://images.prismic.io/arock-website-2023/9ef06a29-91de-4fb2-bb2a-2d208f8fcc2a_AROCK-_1497.jpg?fm=webp&q=100&fit=crop" alt="" />
             </div>
-            <div onClick={menuBarCloses} className="uppercase cursor-pointer font-[a4]">
+            <div
+                onClick={menuBarCloses}
+                className="uppercase cursor-pointer font-[a4] self-end sm:self-auto text-right relative -top-[2%] right-[40%] sm:top-[5%] sm:-right-[2%]"
+            >
                 Close
             </div>
+
         </div>
     );
 };
